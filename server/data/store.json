@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "id": "75123cc7-767f-4586-a13b-845c2d407728",
+      "name": "Rimi Singha",
+      "email": "rimisingha0102@gmail.com",
+      "passwordHash": "040c0657001b7efb593aa37dd982f17d:bac2983b166539d5ce4efcac33a17cc09317e7cfecf6967ff09b9027c4aebe4775a80095693de8288a80db9ad2cfbc5c2c342d0c5be135fa68af58ebbc7107ed",
+      "workspaceName": "Rimi",
+      "createdAt": "2026-12-14T20:07:09.719Z"
+    }
+  ],
+  "entries": [
+    {
+      "id": "61a12c09-2ad5-467a-917a-2bc5e2803899",
+      "userId": "75123cc7-767f-4586-a13b-845c2d407728",
+      "dateLabel": "Dec 15",
+      "text": "ok so i decativated my insta acc, i made this vibe coded project uptick, but also i slept for more than usual , umm also my screen time for today is 12 hours ik its bad",
+      "score": 52,
+      "reflection": "Thanks for checking in. Your day is one part of a much longer story, and noticing it is a meaningful first step.",
+      "activities": [
+        {
+          "category": "Career & Skills",
+          "description": "Career & Skills activity detected"
+        }
+      ],
+      "createdAt": "2026-12-14T20:09:23.913Z"
+    }
+  ],
+  "goals": [],
+  "revokedTokens": []
+}
